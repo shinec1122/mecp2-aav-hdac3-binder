@@ -4,8 +4,8 @@
 
 ## Repository Contents
 - `prodigy_binder_results.csv`: 6개 설계 후보(`binder_1` ~ `binder_6`)의 PRODIGY 예측 결과(37.0°C 기준 ΔG, Kd, Intermolecular Contacts)
-- `analyze_binder.py`: 후보군 ΔG 비교, IC–ΔG 상관관계 분석, 1:1 평형 결합 등온선 시뮬레이션 그래프 생성 스크립트
-- `binder_analysis_summary.png`: 보고서 첨부용 3패널 분석 결과 시각화 이미지
+- `분석.py`: 후보군 ΔG 비교, IC–ΔG 상관관계 분석, 1:1 평형 결합 등온선 시뮬레이션 그래프 생성 스크립트
+- `그래프.py`: 보고서 첨부용 3패널 분석 결과 시각화 이미지
 
 ## Key Result
 - **Top Candidate:** `binder_4` (ΔG = **-14.6 kcal/mol**, Kd = **4.70e-11 M / 0.05 nM**, IC = **125**)
