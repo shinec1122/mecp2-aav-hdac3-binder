@@ -1,0 +1,7 @@
+﻿Candidate,dG (kcal/mol),Kd (M),Kd (nM),Intermolecular Contacts
+binder_4,-14.6,4.70e-11,0.05,125
+binder_3,-10.5,3.90e-08,39.0,85
+binder_6,-10.4,4.50e-08,45.0,81
+binder_5,-10.3,5.30e-08,53.0,77
+binder_1,-9.7,1.30e-07,130.0,66
+binder_2,-8.6,8.00e-07,800.0,65
